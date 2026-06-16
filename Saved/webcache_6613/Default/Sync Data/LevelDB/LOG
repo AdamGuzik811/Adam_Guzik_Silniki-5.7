@@ -1,2 +1,3 @@
-2026/06/16-19:34:45.736 79b0 Creating DB C:\Users\Adam\Documents\Unreal Projects\Adam_Guzik_Silniki 5.7\Saved\webcache_6613\Default\Sync Data\LevelDB since it was missing.
-2026/06/16-19:34:45.756 79b0 Reusing MANIFEST C:\Users\Adam\Documents\Unreal Projects\Adam_Guzik_Silniki 5.7\Saved\webcache_6613\Default\Sync Data\LevelDB/MANIFEST-000001
+2026/06/16-21:11:58.430 128 Reusing MANIFEST C:\Users\Adam\Documents\Unreal Projects\Adam_Guzik_Silniki 5.7\Saved\webcache_6613\Default\Sync Data\LevelDB/MANIFEST-000001
+2026/06/16-21:11:58.431 128 Recovering log #3
+2026/06/16-21:11:58.432 128 Reusing old log C:\Users\Adam\Documents\Unreal Projects\Adam_Guzik_Silniki 5.7\Saved\webcache_6613\Default\Sync Data\LevelDB/000003.log 
