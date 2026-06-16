@@ -1,0 +1,138 @@
+[35968:29236:0616/193445.691:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[35968:29236:0616/193445.732:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[29508:14772:0616/193448.833:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-E3F8E44874235C4322D877DF6D5C498B will be ignored
+[35968:29236:0616/193451.914:ERROR:device_event_log_impl.cc(196)] [19:34:51.908] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/193452.532:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/193505.379:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/193505.604:ERROR:device_event_log_impl.cc(196)] [19:35:05.598] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/193608.105:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/193710.929:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/193816.253:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/193921.310:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/194021.435:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/194124.126:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/194225.647:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/194331.019:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/194435.909:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/194535.812:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/194638.557:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/194741.167:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/194843.807:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/194948.934:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/195053.929:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/195154.183:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/195259.902:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/195400.300:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/195501.637:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/195604.781:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/195707.690:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/195810.643:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/195913.822:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/200017.279:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/200120.367:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/200223.731:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/200325.496:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/200428.406:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/200531.577:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/200634.529:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/200737.737:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/201007.924:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/201008.035:ERROR:device_event_log_impl.cc(196)] [20:10:08.023] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/201108.013:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/201213.254:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/201313.224:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/201415.987:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/201518.813:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/201621.755:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/201624.445:ERROR:device_event_log_impl.cc(196)] [20:16:24.438] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/201723.876:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/201826.957:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/201929.996:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/202033.146:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/202136.632:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/202243.165:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/202344.412:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/202345.857:ERROR:device_event_log_impl.cc(196)] [20:23:45.855] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/202445.431:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/202548.765:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/202651.606:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/202652.940:ERROR:device_event_log_impl.cc(196)] [20:26:52.929] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/202753.311:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/202755.173:ERROR:device_event_log_impl.cc(196)] [20:27:55.170] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:29236:0616/202858.787:ERROR:device_event_log_impl.cc(196)] [20:28:58.613] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/202859.166:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/202959.643:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/203001.793:ERROR:device_event_log_impl.cc(196)] [20:30:01.792] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/203105.584:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/203206.666:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/203207.735:ERROR:device_event_log_impl.cc(196)] [20:32:07.529] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/203309.707:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/203312.025:ERROR:device_event_log_impl.cc(196)] [20:33:12.020] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/203411.573:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/203413.890:ERROR:device_event_log_impl.cc(196)] [20:34:13.881] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/203514.694:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/203516.266:ERROR:device_event_log_impl.cc(196)] [20:35:16.256] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/203618.069:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/203721.024:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/203722.401:ERROR:device_event_log_impl.cc(196)] [20:37:22.194] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/203823.975:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/203825.498:ERROR:device_event_log_impl.cc(196)] [20:38:25.486] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/203926.996:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/204030.012:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/204030.567:ERROR:device_event_log_impl.cc(196)] [20:40:30.554] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/204133.227:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/204133.937:ERROR:device_event_log_impl.cc(196)] [20:41:33.937] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/204235.745:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/204338.314:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/204340.386:ERROR:device_event_log_impl.cc(196)] [20:43:40.371] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:29236:0616/204442.616:ERROR:device_event_log_impl.cc(196)] [20:44:42.608] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/204443.541:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/204544.044:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/204546.702:ERROR:device_event_log_impl.cc(196)] [20:45:46.691] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/204647.671:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/204649.566:ERROR:device_event_log_impl.cc(196)] [20:46:49.560] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/204750.764:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/204753.915:ERROR:device_event_log_impl.cc(196)] [20:47:53.879] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/204854.225:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/204855.574:ERROR:device_event_log_impl.cc(196)] [20:48:55.559] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/204956.057:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/204958.926:ERROR:device_event_log_impl.cc(196)] [20:49:58.914] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/205059.412:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/205101.858:ERROR:device_event_log_impl.cc(196)] [20:51:01.586] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/205202.783:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/205205.836:ERROR:device_event_log_impl.cc(196)] [20:52:05.825] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/205305.548:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/205307.615:ERROR:device_event_log_impl.cc(196)] [20:53:07.601] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/205408.812:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/205409.984:ERROR:device_event_log_impl.cc(196)] [20:54:09.741] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/205412.143:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/205511.990:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/205512.220:ERROR:device_event_log_impl.cc(196)] [20:55:12.208] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/205614.961:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/205617.313:ERROR:device_event_log_impl.cc(196)] [20:56:17.185] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/205717.739:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/205718.839:ERROR:device_event_log_impl.cc(196)] [20:57:18.833] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/205820.656:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/205823.691:ERROR:device_event_log_impl.cc(196)] [20:58:23.688] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/205923.884:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/205925.513:ERROR:device_event_log_impl.cc(196)] [20:59:25.264] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/210025.377:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/210028.061:ERROR:device_event_log_impl.cc(196)] [21:00:27.972] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/210130.376:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/210132.253:ERROR:device_event_log_impl.cc(196)] [21:01:32.238] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:29236:0616/210232.593:ERROR:device_event_log_impl.cc(196)] [21:02:32.582] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/210233.007:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/210343.605:ERROR:device_event_log_impl.cc(196)] [21:03:43.412] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/210343.779:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/210444.052:ERROR:device_event_log_impl.cc(196)] [21:04:43.931] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/210444.495:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/210540.868:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/210643.755:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/210646.142:ERROR:device_event_log_impl.cc(196)] [21:06:46.131] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:29236:0616/210748.707:ERROR:device_event_log_impl.cc(196)] [21:07:48.696] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/210748.809:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/210852.089:ERROR:device_event_log_impl.cc(196)] [21:08:52.075] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:7164:0616/210853.937:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:7164:0616/210954.568:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[35968:29236:0616/210955.779:ERROR:device_event_log_impl.cc(196)] [21:09:55.459] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[35968:29236:0616/211003.609:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

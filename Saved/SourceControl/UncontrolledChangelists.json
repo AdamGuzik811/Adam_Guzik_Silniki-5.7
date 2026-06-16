@@ -1,0 +1,47 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/2/XI/HOHW9OCP1RFSWURJPEMKLH.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/7/9U/LX1V7VMVCJYM0L8M73345U.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/8/Z7/W1SXRCM1KAKBJOIZDLHZ47.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/7/1W/HZO1JGSX2TUI7M4EJBPS7N.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/C/2F/90ZD3B6C6AFZXT5UZBM2TT.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/B/YB/ATXIELRIS7H2KUZ5GRH0DT.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/C/WR/90VKQRBN9R20T7FCSF040W.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/D/O9/34ZZIELVQ3D5YU6STN4N85.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/8/UO/FXB6NOPKBNQCUZ4G6RYZ4S.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/A/WB/0OOK75DAS1KOQBMDQQA7DQ.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/D/43/IIWHX2IC760X1YZWK09E1U.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/4/7G/DAXYX4LBZECS2IDN39WEYS.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/1/PZ/YYH2BLT8HPG26NE8FT2393.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/5/0J/9N3EE9FQ5XPW433B8SGLG3.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/6/LR/S3CECE9Q970J3855OQRU0O.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/8/8H/MYRLO9W84JX32L4ZBL1JZT.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/0/O0/X5IEALSQWCUPZGXT2LYLN2.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/C/TG/8ADMYIRP9XK9Y8Z56RY4B6.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/5/9D/60YSKHVQ3S6GB2IISR0578.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/E/2H/RSOTC5VVTJ5EAYMUUOSW5L.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/9/9H/8ANYVFC46KKJS43D7SXG87.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/8/JP/VACC733EBN15QWHTZJ9MS9.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/C/6B/UHAEJWRA8ANGSVTH57A4WG.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/B/4W/L4RRKX0CKNW35Q3X7FW3VD.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/B/NP/QPTHL2HFQKOEW0VYVEYJH1.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/5/EO/HCKQMQH0NUX3C9Q3XGYY4Z.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/FirstPerson/Blueprints/BP_Cel.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalObjects__/FirstPerson/Maps/FirstPersonMap/E/2M/ESWAVQBPX1XK2OH2YGVZCM.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalObjects__/FirstPerson/Maps/FirstPersonMap/D/PH/WQFJJGR81PTWACYGUC1CP5.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalObjects__/FirstPerson/Maps/FirstPersonMap/A/JH/8TTAOMHN06NOHWGDJXKH1N.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalObjects__/FirstPerson/Maps/FirstPersonMap/8/9P/KRNGZ1PU2Y3ACDDE2D2XC5.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalObjects__/FirstPerson/Maps/FirstPersonMap/7/ZX/JUGNISA5MV8V8FE530PDPQ.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/0/WB/V4ALNTJYOVWM8BU452CKV5.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/FirstPerson/Blueprints/GM_Strzelanie.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/FirstPerson/Blueprints/BP_EndScreen.uasset",
+				"C:/Users/Adam/Documents/Unreal Projects/Adam_Guzik_Silniki 5.7/Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset"
+			]
+		}
+	]
+}
